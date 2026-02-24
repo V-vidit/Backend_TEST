@@ -1,0 +1,22 @@
+# Dependencies
+/node_modules
+/jspm_packages
+
+# Testing
+/coverage
+/.nyc_output
+
+# Production
+/build
+/dist
+/tmp
+*.pid
+*.seed
+*.log
+*.gz
+
+# Configuration
+.env
+.DS_Store
+npm-debug.log*
+yarn-error.log*
